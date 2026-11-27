@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Viern M. Casiño | AI Video Editor Portfolio</title>
+  
+  <meta name="description" content="Gabriel Viern M. Casiño - Computer Engineering Graduate, CSC Eligible, and AI Video Editor specializing in AI-generated video editing, Premiere Pro post-production, and visual storytelling.">
+  <meta name="keywords" content="Gabriel Viern M. Casiño, AI Video Editor, Premiere Pro, Photoshop, Video Editing, Computer Engineering">
+  <meta name="author" content="Gabriel Viern M. Casiño">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gabriel Viern M. Casiño | AI Video Editor Portfolio">
+  <meta property="og:description" content="Portfolio of Gabriel Viern M. Casiño — AI video editor, Computer Engineer, and visual storyteller.">
+  <meta property="og:image" content="assets/graduation-portrait.webp">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gabriel Viern M. Casiño | AI Video Editor Portfolio">
+  <meta name="twitter:description" content="Portfolio of Gabriel Viern M. Casiño — AI video editor, Computer Engineer, and visual storyteller.">
+  <meta name="twitter:image" content="assets/graduation-portrait.webp">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#090a0c',
+              dark: '#111317',
+              card: '#16191f',
+              border: 'rgba(255, 255, 255, 0.08)',
+              accent: '#f4f4f5'
+            }
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'Cambria', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[#090a0c] text-neutral-300 font-sans antialiased selection:bg-white selection:text-black">
+
+  <!-- ========================================================================= -->
+  <!-- NAVBAR -->
+  <!-- ========================================================================= -->
+  <header>
+    <nav class="fixed top-0 w-full z-40 bg-[#090a0c]/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="#hero" class="text-lg md:text-xl text-white font-serif tracking-wider hover:text-neutral-300 transition-colors cursor-pointer">
+          Gabriel Viern M. Casiño
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center space-x-10 text-[11px] uppercase tracking-[0.25em] font-medium text-neutral-400">
+          <a href="#work" class="hover:text-white transition-colors">Work</a>
+          <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+
+        <!-- Desktop Social Links -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="https://github.com/gabbyviern" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub" class="text-neutral-400 hover:text-white hover:scale-110 transition-all p-2 flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/gabriel-viern-casi%C3%B1o-29495a44b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn" class="text-neutral-400 hover:text-white hover:scale-110 transition-all p-2 flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.77-1.72-1.72s.77-1.72 1.72-1.72 1.72.77 1.72 1.72-.77 1.72-1.72 1.72m1.39 9.74v-8.37H5.07v8.37h2.78z"></path>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/sweggy.vierny" target="_blank" rel="noopener noreferrer" aria-label="Facebook Profile" title="Facebook" class="text-neutral-400 hover:text-white hover:scale-110 transition-all p-2 flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobile-menu-toggle" type="button" class="md:hidden text-white hover:text-neutral-300 transition-colors p-2" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg id="menu-icon" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg id="close-icon" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-[#090a0c]/98 border-b border-white/10 px-6 py-6 transition-all">
+        <div class="flex flex-col space-y-4 text-xs uppercase tracking-[0.25em] font-medium text-neutral-300">
+          <a href="#work" class="py-2 hover:text-white transition-colors">Work</a>
+          <a href="#skills" class="py-2 hover:text-white transition-colors">Skills</a>
+          <a href="#about" class="py-2 hover:text-white transition-colors">About</a>
+          <a href="#contact" class="py-2 hover:text-white transition-colors">Contact</a>
+        </div>
+        <div class="flex items-center space-x-6 mt-6 pt-6 border-t border-white/10">
+          <a href="https://github.com/gabbyviern" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-white">
+            <span class="sr-only">GitHub</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/gabriel-viern-casi%C3%B1o-29495a44b/" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-white">
+            <span class="sr-only">LinkedIn</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.77-1.72-1.72s.77-1.72 1.72-1.72 1.72.77 1.72 1.72-.77 1.72-1.72 1.72m1.39 9.74v-8.37H5.07v8.37h2.78z"></path>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/sweggy.vierny" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-white">
+            <span class="sr-only">Facebook</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- HERO SECTION -->
+  <!-- ========================================================================= -->
+  <section id="hero" class="relative h-screen min-h-[700px] w-full overflow-hidden flex items-center justify-center">
+    <!-- Hero Background Image & Overlays -->
+    <div class="absolute inset-0 z-0 bg-[#090a0c]">
+      <img src="assets/hero-background.webp" alt="Ambient Visual Background" decoding="async" class="w-full h-full object-cover opacity-35 filter brightness-75 contrast-125">
+      <!-- Dark Vignette and Gradient Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-t from-[#090a0c] via-[#090a0c]/60 to-[#090a0c]/80"></div>
+      <div class="absolute inset-0 bg-radial-vignette opacity-70"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center mt-12">
+      <!-- Badge -->
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm mb-8">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="text-[11px] tracking-[0.25em] uppercase font-mono text-neutral-300 font-medium">AI Video Editor</span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif text-white tracking-tight mb-6 leading-none">
+        Hi, I'm <span class="italic font-normal">Gab!</span>
+      </h1>
+
+      <!-- One-line Tagline -->
+      <p class="text-base md:text-xl font-light text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-10 tracking-wide">
+        Freshly graduated Computer Engineer and CSC eligible, with a passion for editing AI-generated and traditional videos.
+      </p>
+
+      <!-- CTA Button -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#contact" class="inline-block relative py-4 px-10 bg-white hover:bg-neutral-200 text-black transition-all duration-300 min-w-[200px] text-center rounded font-semibold text-xs tracking-[0.2em] uppercase shadow-lg shadow-white/5 hover:scale-[1.02]">
+          Let's Work Together
+        </a>
+        <a href="#work" class="inline-block relative py-4 px-10 bg-transparent hover:bg-white/5 text-neutral-300 hover:text-white border border-white/20 hover:border-white/40 transition-all duration-300 min-w-[200px] text-center rounded text-xs tracking-[0.2em] uppercase">
+          Explore Works
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 flex flex-col items-center opacity-60 hover:opacity-100 transition-opacity">
+      <span class="text-[9px] uppercase tracking-[0.3em] font-mono mb-2 text-neutral-400">Scroll</span>
+      <div class="w-px h-8 bg-gradient-to-b from-white/60 to-transparent animate-bounce"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- "MY WORKS" SECTION -->
+  <!-- ========================================================================= -->
+  <section id="work" class="py-24 md:py-32 bg-[#090a0c] px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Header with Category Filters -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 border-b border-white/10 pb-8 gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.3em] font-mono text-neutral-400 block mb-2">Portfolio</span>
+          <h2 class="text-3xl md:text-5xl font-serif text-white tracking-tight">My Works</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" class="filter-btn px-4 py-2 text-xs uppercase tracking-widest font-medium rounded border border-white bg-white text-black transition-all" data-filter="all">
+            All
+          </button>
+          <button type="button" class="filter-btn px-4 py-2 text-xs uppercase tracking-widest font-medium rounded border border-white/10 bg-transparent text-neutral-400 hover:text-white hover:border-white/30 transition-all" data-filter="ai">
+            AI Videos
+          </button>
+          <button type="button" class="filter-btn px-4 py-2 text-xs uppercase tracking-widest font-medium rounded border border-white/10 bg-transparent text-neutral-400 hover:text-white hover:border-white/30 transition-all" data-filter="traditional">
+            Traditional Edits
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Video Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        <!-- Rendered dynamically by js/main.js -->
+      </div>
+
+      <!-- Client Note / Instruction Box -->
+      <div class="mt-16 p-6 rounded-lg border border-dashed border-white/15 bg-white/[0.02] text-center max-w-2xl mx-auto">
+        <p class="text-xs font-mono text-neutral-400">
+          💡 <strong class="text-neutral-200">Video Integration Tip:</strong> You can add or swap any YouTube, Google Drive, Facebook, or MP4 video URL directly in <code class="text-neutral-200 bg-white/10 px-1.5 py-0.5 rounded">js/main.js</code> under <code class="text-neutral-200 bg-white/10 px-1.5 py-0.5 rounded">PORTFOLIO_PROJECTS</code>.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- SKILLS & TECHNICAL BACKGROUND (Replaces "The Executive Suit") -->
+  <!-- ========================================================================= -->
+  <section id="skills" class="py-24 md:py-32 bg-[#0e1014] border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Column: Graduation Portrait & Academic Credentials -->
+        <div class="lg:col-span-5">
+          <div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-[#090a0c] border border-white/10 shadow-2xl group">
+            <img 
+              src="assets/graduation-portrait.webp" 
+              alt="Gabriel Viern M. Casiño - Graduation Portrait" 
+              loading="lazy" 
+              decoding="async" 
+              class="w-full h-full object-cover object-top filter grayscale contrast-110 group-hover:grayscale-0 transition-all duration-700 ease-out"
+            />
+            <!-- Dark gradient at base -->
+            <div class="absolute inset-0 bg-gradient-to-t from-[#090a0c] via-[#090a0c]/20 to-transparent"></div>
+            
+            <!-- Credentials Overlay Badge -->
+            <div class="absolute bottom-6 left-6 right-6 p-4 rounded bg-[#090a0c]/90 backdrop-blur-md border border-white/10">
+              <span class="text-[10px] font-mono tracking-widest text-emerald-400 uppercase block mb-1">Verified Credentials</span>
+              <h3 class="text-base font-serif text-white">BS Computer Engineering</h3>
+              <p class="text-xs text-neutral-400 mt-0.5">Univ. of Science and Technology of Southern Philippines (USTP)</p>
+              <div class="inline-block mt-2 px-2.5 py-0.5 text-[10px] font-mono tracking-wider uppercase bg-white/10 text-neutral-200 rounded">
+                CSC Eligible (Civil Service Commission)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Skills & Technical Background -->
+        <div class="lg:col-span-7 flex flex-col justify-center">
+          
+          <div class="mb-10">
+            <span class="text-xs uppercase tracking-[0.3em] font-mono text-neutral-400 block mb-2">Expertise</span>
+            <h2 class="text-3xl md:text-5xl font-serif text-white tracking-tight mb-4">
+              Tools &amp; Capabilities
+            </h2>
+            <p class="text-neutral-400 text-sm md:text-base font-light leading-relaxed">
+              Bridging engineering precision with creative visual storytelling. Proficient in industry-standard editing software, cutting-edge AI generation workflows, and computer systems support.
+            </p>
+          </div>
+
+          <!-- Video Editing & Creative Tools Grid -->
+          <div class="space-y-6 mb-12">
+            
+            <!-- Skill 1 -->
+            <div class="p-4 rounded-lg bg-white/[0.03] border border-white/10 hover:border-white/20 transition-all">
+              <div class="flex justify-between items-center mb-2">
+                <div class="flex items-center space-x-3">
+                  <div class="w-8 h-8 rounded bg-[#201c38] text-[#9999ff] font-bold text-xs flex items-center justify-center font-mono">Pr</div>
+                  <div>
+                    <h4 class="text-sm font-semibold text-white">Adobe Premiere Pro</h4>
+                    <p class="text-xs text-neutral-400 font-light">Timeline post-production, multi-cam editing, audio scrubbing &amp; color grading</p>
+                  </div>
+                </div>
+                <span class="text-xs font-mono text-neutral-300 font-medium">Advanced</span>
+              </div>
+              <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-white h-full rounded-full w-[90%]"></div>
+              </div>
+            </div>
+
+            <!-- Skill 2 -->
+            <div class="p-4 rounded-lg bg-white/[0.03] border border-white/10 hover:border-white/20 transition-all">
+              <div class="flex justify-between items-center mb-2">
+                <div class="flex items-center space-x-3">
+                  <div class="w-8 h-8 rounded bg-[#1b263b] text-[#38bdf8] font-bold text-xs flex items-center justify-center font-mono">AI</div>
+                  <div>
+                    <h4 class="text-sm font-semibold text-white">AI Video Generation &amp; Editing</h4>
+                    <p class="text-xs text-neutral-400 font-light">AI prompt engineering, generative motion, frame interpolation &amp; visual FX</p>
+                  </div>
+                </div>
+                <span class="text-xs font-mono text-neutral-300 font-medium">Specialist</span>
+              </div>
+              <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-white h-full rounded-full w-[88%]"></div>
+              </div>
+            </div>
+
+            <!-- Skill 3 -->
+            <div class="p-4 rounded-lg bg-white/[0.03] border border-white/10 hover:border-white/20 transition-all">
+              <div class="flex justify-between items-center mb-2">
+                <div class="flex items-center space-x-3">
+                  <div class="w-8 h-8 rounded bg-[#162740] text-[#31a8ff] font-bold text-xs flex items-center justify-center font-mono">Ps</div>
+                  <div>
+                    <h4 class="text-sm font-semibold text-white">Adobe Photoshop</h4>
+                    <p class="text-xs text-neutral-400 font-light">Thumbnail design, visual asset cleanup, color manipulation &amp; layer composition</p>
+                  </div>
+                </div>
+                <span class="text-xs font-mono text-neutral-300 font-medium">Proficient</span>
+              </div>
+              <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-white h-full rounded-full w-[82%]"></div>
+              </div>
+            </div>
+
+            <!-- Skill 4 -->
+            <div class="p-4 rounded-lg bg-white/[0.03] border border-white/10 hover:border-white/20 transition-all">
+              <div class="flex justify-between items-center mb-2">
+                <div class="flex items-center space-x-3">
+                  <div class="w-8 h-8 rounded bg-[#1e293b] text-neutral-200 font-bold text-xs flex items-center justify-center font-mono">MS</div>
+                  <div>
+                    <h4 class="text-sm font-semibold text-white">Microsoft Word &amp; Excel</h4>
+                    <p class="text-xs text-neutral-400 font-light">Project tracking, spreadsheet data management &amp; professional technical documentation</p>
+                  </div>
+                </div>
+                <span class="text-xs font-mono text-neutral-300 font-medium">Proficient</span>
+              </div>
+              <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-white h-full rounded-full w-[85%]"></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Technical Background Badges -->
+          <div>
+            <h4 class="text-xs font-mono uppercase tracking-[0.2em] text-neutral-400 mb-3">Technical Background &amp; Engineering Disciplines</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="flex items-start space-x-2.5 p-3 rounded bg-white/[0.02] border border-white/5">
+                <span class="text-neutral-400 text-sm mt-0.5">⚙️</span>
+                <div>
+                  <h5 class="text-xs font-semibold text-white">Hardware Troubleshooting</h5>
+                  <p class="text-[11px] text-neutral-400">Component diagnostics, maintenance &amp; repair</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-2.5 p-3 rounded bg-white/[0.02] border border-white/5">
+                <span class="text-neutral-400 text-sm mt-0.5">🛠️</span>
+                <div>
+                  <h5 class="text-xs font-semibold text-white">IT &amp; Technical Support</h5>
+                  <p class="text-[11px] text-neutral-400">Assistant Computer Technician experience</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-2.5 p-3 rounded bg-white/[0.02] border border-white/5">
+                <span class="text-neutral-400 text-sm mt-0.5">📊</span>
+                <div>
+                  <h5 class="text-xs font-semibold text-white">Data Management</h5>
+                  <p class="text-[11px] text-neutral-400">Structured organization, spreadsheets &amp; logging</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-2.5 p-3 rounded bg-white/[0.02] border border-white/5">
+                <span class="text-neutral-400 text-sm mt-0.5">💻</span>
+                <div>
+                  <h5 class="text-xs font-semibold text-white">Basic Programming</h5>
+                  <p class="text-[11px] text-neutral-400">Algorithmic logic, scripting &amp; code analysis</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- ABOUT SECTION -->
+  <!-- ========================================================================= -->
+  <section id="about" class="py-24 md:py-32 bg-[#090a0c] text-center border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-6">
+      
+      <!-- Icon Accent -->
+      <div class="flex justify-center mb-8">
+        <div class="w-14 h-14 rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-white shadow-xl">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+          </svg>
+        </div>
+      </div>
+
+      <span class="text-xs uppercase tracking-[0.3em] font-mono text-neutral-400 block mb-3">About Gabriel</span>
+      <h2 class="text-3xl md:text-5xl font-serif text-white tracking-tight mb-8">
+        Engineering Logic Meets Creative Vision
+      </h2>
+
+      <!-- Exact User Biography Paragraph -->
+      <div class="bg-white/[0.02] border border-white/10 rounded-xl p-8 md:p-12 mb-12 shadow-xl">
+        <p class="text-base md:text-lg font-light text-neutral-300 leading-relaxed text-justify md:text-center">
+          Computer Engineering graduate and Civil Service Professional eligible with hands-on experience in video editing, graphic design, and technical support. Skilled in Adobe Premiere Pro and Photoshop with a growing focus on AI-assisted video creation. Fast learner, detail-oriented, and dependable in both independent and team settings.
+        </p>
+      </div>
+
+      <!-- What I Offer Row -->
+      <div class="text-left mb-16">
+        <h3 class="text-xs uppercase tracking-[0.25em] font-mono text-neutral-400 text-center mb-8">What I Offer</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-lg bg-white/[0.02] border border-white/10 hover:border-white/20 transition-all">
+            <h4 class="text-lg font-serif text-white mb-2">AI-Enhanced Videos</h4>
+            <p class="text-sm text-neutral-400 font-light leading-relaxed">
+              Producing high-impact generative visual clips, stylized transitions, and cinematic concept videos with state-of-the-art AI tooling.
+            </p>
+          </div>
+          <div class="p-6 rounded-lg bg-white/[0.02] border border-white/10 hover:border-white/20 transition-all">
+            <h4 class="text-lg font-serif text-white mb-2">Short-Form Content</h4>
+            <p class="text-sm text-neutral-400 font-light leading-relaxed">
+              Fast-paced, high-retention vertical videos optimized for TikTok, Instagram Reels, and YouTube Shorts with snappy text and sound hooks.
+            </p>
+          </div>
+          <div class="p-6 rounded-lg bg-white/[0.02] border border-white/10 hover:border-white/20 transition-all">
+            <h4 class="text-lg font-serif text-white mb-2">Full Post-Production</h4>
+            <p class="text-sm text-neutral-400 font-light leading-relaxed">
+              Complete timeline editing with Premiere Pro, including audio cleanup, pacing, multi-track scoring, color balancing, and thumbnail creation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- STATS BLOCK (Replaces "The Awami Standard" block) -->
+  <!-- ========================================================================= -->
+  <section id="stats" class="py-16 md:py-20 bg-[#0e1014] border-y border-white/5">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-white/10">
+        
+        <!-- Stat 1 -->
+        <div class="pt-6 md:pt-0 px-4">
+          <span class="block text-4xl md:text-5xl font-serif text-white mb-2 font-normal">50+</span>
+          <span class="text-[11px] md:text-xs text-neutral-400 uppercase tracking-widest font-mono">[TODO: Videos Edited]</span>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="pt-6 md:pt-0 px-4">
+          <span class="block text-4xl md:text-5xl font-serif text-white mb-2 font-normal">4+</span>
+          <span class="text-[11px] md:text-xs text-neutral-400 uppercase tracking-widest font-mono">[TODO: Core Creative Tools]</span>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="pt-6 md:pt-0 px-4">
+          <span class="block text-4xl md:text-5xl font-serif text-white mb-2 font-normal">100%</span>
+          <span class="text-[11px] md:text-xs text-neutral-400 uppercase tracking-widest font-mono">[TODO: Client Dedication]</span>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="pt-6 md:pt-0 px-4">
+          <span class="block text-4xl md:text-5xl font-serif text-white mb-2 font-normal">CSC</span>
+          <span class="text-[11px] md:text-xs text-neutral-400 uppercase tracking-widest font-mono">Civil Service Eligible</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- CONTACT SECTION -->
+  <!-- ========================================================================= -->
+  <section id="contact" class="py-24 md:py-32 bg-[#090a0c] px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      
+      <span class="text-xs uppercase tracking-[0.3em] font-mono text-neutral-400 block mb-3">Get In Touch</span>
+      <h2 class="text-4xl md:text-6xl font-serif text-white tracking-tight mb-6">
+        Let's Work Together
+      </h2>
+      <p class="text-neutral-400 text-base md:text-lg font-light max-w-xl mx-auto mb-12 leading-relaxed">
+        Have a video editing project, short-form campaign, or technical collaboration in mind? Reach out and let's bring your creative vision to reality.
+      </p>
+
+      <!-- Contact Info Card -->
+      <div class="bg-[#111317] border border-white/10 rounded-xl p-8 md:p-12 max-w-2xl mx-auto shadow-2xl mb-12">
+        <div class="flex flex-col items-center justify-center space-y-6">
+          
+          <!-- Email Box -->
+          <div class="w-full">
+            <span class="text-[11px] font-mono uppercase tracking-widest text-neutral-400 block mb-2">Direct Email Address</span>
+            <a href="mailto:viern.casino16@gmail.com" class="text-lg md:text-2xl font-serif text-white hover:text-neutral-300 transition-colors break-all">
+              viern.casino16@gmail.com
+            </a>
+            <div class="mt-3 flex items-center justify-center space-x-4 text-xs font-mono text-neutral-400">
+              <span>Direct: +63 975 6830260</span>
+              <span>&bull;</span>
+              <span>Zone 11, Poblacion, Tagoloan, 9001</span>
+            </div>
+          </div>
+
+          <!-- Send Email CTA Button -->
+          <div class="pt-2 w-full max-w-xs">
+            <a href="mailto:viern.casino16@gmail.com" class="w-full block py-3.5 px-6 bg-white hover:bg-neutral-200 text-black font-semibold text-xs uppercase tracking-[0.2em] rounded text-center transition-all duration-300 shadow-lg shadow-white/5 hover:scale-[1.02]">
+              Send Me An Email
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Social Media Connect -->
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] font-mono text-neutral-400 block mb-6">Connect On Social Media</span>
+        <div class="flex items-center justify-center gap-6">
+          <a href="https://github.com/gabbyviern" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 hover:border-white/30 bg-white/[0.03] text-neutral-300 hover:text-white transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            <span class="text-xs font-mono">GitHub</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/gabriel-viern-casi%C3%B1o-29495a44b/" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 hover:border-white/30 bg-white/[0.03] text-neutral-300 hover:text-white transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.77-1.72-1.72s.77-1.72 1.72-1.72 1.72.77 1.72 1.72-.77 1.72-1.72 1.72m1.39 9.74v-8.37H5.07v8.37h2.78z"></path>
+            </svg>
+            <span class="text-xs font-mono">LinkedIn</span>
+          </a>
+
+          <a href="https://www.facebook.com/sweggy.vierny" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 hover:border-white/30 bg-white/[0.03] text-neutral-300 hover:text-white transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+            </svg>
+            <span class="text-xs font-mono">Facebook</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================================= -->
+  <footer class="bg-[#050608] pt-16 pb-12 border-t border-white/10 text-neutral-400">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <div class="flex flex-col md:flex-row items-center justify-between pb-10 border-b border-white/10 gap-6">
+        <div>
+          <a href="#hero" class="text-xl font-serif tracking-wider text-white hover:text-neutral-300 transition-colors">
+            Gabriel Viern M. Casiño
+          </a>
+          <p class="text-xs font-mono uppercase tracking-[0.25em] text-neutral-400 mt-1">
+            AI Video Editor &amp; Computer Engineer
+          </p>
+        </div>
+
+        <!-- Quick Jump Links -->
+        <div class="flex items-center space-x-8 text-xs uppercase tracking-widest font-mono">
+          <a href="#work" class="hover:text-white transition-colors">Work</a>
+          <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex items-center space-x-4">
+          <a href="https://github.com/gabbyviern" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-white transition-colors p-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/gabriel-viern-casi%C3%B1o-29495a44b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-white transition-colors p-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.77-1.72-1.72s.77-1.72 1.72-1.72 1.72.77 1.72 1.72-.77 1.72-1.72 1.72m1.39 9.74v-8.37H5.07v8.37h2.78z"></path>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/sweggy.vierny" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-white transition-colors p-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Copyright Notice -->
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-400 gap-4">
+        <p>&copy; 2026 Gabriel Viern M. Casiño. All rights reserved.</p>
+        <p class="font-mono text-[11px] text-neutral-400">Crafted with precision &bull; Computer Engineer &amp; Video Editor</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- VIDEO PLAYER MODAL -->
+  <!-- ========================================================================= -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <!-- Dark Backdrop Overlay -->
+    <div id="modal-backdrop" class="fixed inset-0 bg-black/85 backdrop-blur-md transition-opacity"></div>
+
+    <!-- Modal Dialog Window -->
+    <div class="relative z-10 w-full max-w-4xl bg-[#111317] border border-white/20 rounded-xl overflow-hidden shadow-2xl animate-fade-in flex flex-col">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#090a0c]">
+        <div>
+          <h3 id="modal-title" class="text-lg md:text-xl font-serif text-white font-medium">Video Player</h3>
+          <p id="modal-desc" class="text-xs text-neutral-400 font-light mt-0.5 line-clamp-1"></p>
+        </div>
+        <button id="modal-close-btn" type="button" class="text-neutral-400 hover:text-white hover:bg-white/10 rounded-full p-2 transition-colors" aria-label="Close modal">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- 16:9 Responsive Video Viewport -->
+      <div class="w-full aspect-video bg-black relative">
+        <div id="modal-player-container" class="w-full h-full">
+          <!-- Dynamic iframe or video element injected here -->
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-3 bg-[#090a0c] border-t border-white/10 flex items-center justify-between text-xs font-mono text-neutral-400">
+        <span>Press <kbd class="px-1.5 py-0.5 bg-white/10 text-neutral-200 rounded">ESC</kbd> or click outside to close</span>
+        <span class="text-neutral-400">Gabriel Viern M. Casiño Portfolio</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

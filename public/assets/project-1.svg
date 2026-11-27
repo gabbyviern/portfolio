@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="glowGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad1)"/>
+  <circle cx="960" cy="200" r="300" fill="#6366f1" opacity="0.15" filter="blur(60px)"/>
+  <circle cx="300" cy="500" r="250" fill="#a855f7" opacity="0.12" filter="blur(60px)"/>
+  
+  <!-- Grid overlay -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+
+  <!-- Center Card Badge & Play Icon -->
+  <g transform="translate(640, 320)">
+    <circle r="56" fill="#000000" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+    <polygon points="-12,-20 22,0 -12,20" fill="#ffffff" opacity="0.95"/>
+  </g>
+
+  <!-- Tag & Text -->
+  <rect x="80" y="70" width="130" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2"/>
+  <text x="145" y="93" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="1.5">AI VIDEO</text>
+  
+  <text x="80" y="580" fill="#ffffff" font-family="Georgia, serif" font-size="44" font-weight="700">Cyberpunk Odyssey</text>
+  <text x="80" y="625" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="20">AI Generative World-Building &amp; Soundscape [TODO: Replace Thumbnail]</text>
+  <text x="80" y="660" fill="#64748b" font-family="system-ui, sans-serif" font-size="14">Premiere Pro • Midjourney • Runway Gen-2</text>
+</svg>
