@@ -64,7 +64,7 @@ export function VideoModal({ project, onClose }: VideoModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-[200] flex items-center justify-center p-4 md:p-10"
+      className="fixed inset-0 z-[200] flex items-center justify-center p-2 sm:p-4 md:p-10"
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-title"
@@ -81,7 +81,7 @@ export function VideoModal({ project, onClose }: VideoModalProps) {
       <div className="relative z-10 w-full max-w-4xl bg-[#0d0e12] border border-white/15 rounded-xl overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.9)] flex flex-col">
 
         {/* Modal Header — cinema-style top bar */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#090a0c]">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-b border-white/10 bg-[#090a0c]">
           <div className="flex items-center space-x-3 min-w-0">
             {/* Tape reel icon (SVG) */}
             <svg
@@ -160,7 +160,7 @@ export function VideoModal({ project, onClose }: VideoModalProps) {
         </div>
 
         {/* ── Cinema Footer ────────────────────────────────────── */}
-        <div className="px-6 py-3 bg-[#090a0c] border-t border-white/10 flex items-center justify-between gap-4">
+        <div className="px-4 sm:px-6 py-2.5 sm:py-3 bg-[#090a0c] border-t border-white/10 flex items-center justify-between gap-4">
           {/* Keyboard hint */}
           <span className="text-[11px] font-mono text-neutral-500">
             Press{" "}

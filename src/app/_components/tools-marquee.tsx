@@ -8,13 +8,13 @@ export function ToolsMarquee() {
   const duplicatedTools = [...MARQUEE_TOOLS, ...MARQUEE_TOOLS];
 
   return (
-    <div className="w-full bg-[#07080a] border-y border-white/5 py-4 overflow-hidden relative select-none">
+    <div className="w-full bg-[#07080a] border-y border-white/5 py-3 sm:py-4 overflow-hidden relative select-none">
       {/* Edge Blur Gradients */}
-      <div className="absolute top-0 bottom-0 left-0 w-24 bg-gradient-to-r from-[#07080a] to-transparent z-10 pointer-events-none" />
-      <div className="absolute top-0 bottom-0 right-0 w-24 bg-gradient-to-l from-[#07080a] to-transparent z-10 pointer-events-none" />
+      <div className="absolute top-0 bottom-0 left-0 w-12 sm:w-24 bg-gradient-to-r from-[#07080a] to-transparent z-10 pointer-events-none" />
+      <div className="absolute top-0 bottom-0 right-0 w-12 sm:w-24 bg-gradient-to-l from-[#07080a] to-transparent z-10 pointer-events-none" />
 
       {/* Marquee Track */}
-      <div className="animate-marquee flex items-center space-x-8">
+      <div className="animate-marquee flex items-center space-x-6 sm:space-x-8">
         {duplicatedTools.map((tool, index) => (
           <div
             key={`${tool}-${index}`}

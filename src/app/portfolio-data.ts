@@ -277,7 +277,7 @@ export const SERVICES: ServiceItem[] = [
 // ------------------------------------------------------------------------------
 export const CONTACT_INFO: ContactConfig = {
   status: "Available for AI video editing & post-production projects",
-  email: "viern.casino16@gmail.com",
+  email: "gabrielviern.casino@gmail.com",
   phone: "+63 975 6830260",
   location: "Zone 11, Poblacion, Tagoloan, 9001",
   resumePdfUrl: "/assets/Gabriel_Casino_Resume.pdf",
